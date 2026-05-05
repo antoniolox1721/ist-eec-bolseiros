@@ -1,0 +1,14 @@
+# Estado do scraper (gerado automaticamente)
+.seen_editais.json
+.pdf_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
